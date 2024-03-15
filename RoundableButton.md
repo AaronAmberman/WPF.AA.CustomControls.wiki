@@ -9,7 +9,7 @@ A simple round-able button.
     - Gets or sets the corner radius for the button. (rounded corners)
 
 ## Methods
-There are no public or protected methods, only private or inherited methods.
+There are no public or protected methods, only inherited methods.
 
 ## Events 
 There are no events other than inherited ones.
