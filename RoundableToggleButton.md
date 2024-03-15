@@ -6,7 +6,7 @@ A simple round-able toggle button.
 
 ## Properties
 - **CornerRadius** 
-    - Gets or sets the corner radius for the button. (rounded corners)
+    - Gets or sets the corner radius for the toggle button. (rounded corners)
 
 ## Methods
 There are no public or protected methods, only private or inherited methods.
