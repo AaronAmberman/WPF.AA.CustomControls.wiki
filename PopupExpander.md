@@ -40,4 +40,4 @@ There are no events other than inherited ones.
 </namespace:PopupExpander>
 ```
 
-Fairly easy to implement and can hold any kind of content.
+Fairly easy to implement and can hold any kind of content. This type extends [Expander](https://learn.microsoft.com/en-us/dotnet/api/system.windows.controls.expander?view=windowsdesktop-8.0) so be sure to check it out for what properties, methods and events are available on the type.
