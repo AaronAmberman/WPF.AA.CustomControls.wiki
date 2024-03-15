@@ -15,6 +15,10 @@ The ColorSlider uses the HSV color space to calculate its values. There are lots
 ## Methods
 There are no public or protected methods, only private or inherited methods.
 
+## Events
+- **SelectedColorChanged**
+    - Occurs when the selected color changes.
+
 ## Usage
 Usage is really easy and you just need to bind to the SelectedColor property. You will get a value of 0 to 359 (360 being 0) because hue color in the HSV space is represented in degrees with 0 and 360 being red. If you are more curious I encourage you to google the HSV color space and read more about it to build understanding.
 
