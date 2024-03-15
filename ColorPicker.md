@@ -49,7 +49,7 @@ There is also another reason to not use the HueColor property, we want this colo
 So the range colors is limited on the slider but we want to do our best to match them if we can. You don't want to have to manually do this so let the ColorPicker. Just use the SelectedColor property as suggested and ignore HueColor and PreviousColor.
 
 ### No Buttons?
-Yes there are no button at the bottom of this ColorPicker because it is just a control. If you want it in a dialog then you are going to have to put it in a dialog. It was designed this way so that it could also be included on a main page or something where you would not need a Save/Cancel button. So it is up to you on how you want to use. Keep that in mind.
+Yes there are no button at the bottom of this ColorPicker because it is just a control. If you want it in a dialog then you are going to have to put it in a dialog. It was designed this way so that it could also be included on a main page or something where you would not need a Save/Cancel button. So it is up to you on how you want to use it. Keep that in mind.
 
 ### Current State (3/15/2024)
 This control is in an alpha development state but is very functional. There are a few areas on the picker portion where the HSV math causes small jumps rather than fluid value transition. Here are the problematic areas visually (more towards white and black)...
