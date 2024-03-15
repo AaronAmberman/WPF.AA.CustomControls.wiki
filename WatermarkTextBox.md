@@ -21,8 +21,8 @@ Usage is very similar to a normal [TextBox](https://learn.microsoft.com/en-us/do
 ```
 <namespace:WatermarkTextBox Watermark="My watermark text" Text="..." />
 
-<cc:WatermarkTextBox Watermark="My image watermark" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,50,5,5" Width="200" Text="...">
-    <cc:WatermarkTextBox.WatermarkTemplate>
+<namespace:WatermarkTextBox Watermark="My image watermark" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5,50,5,5" Width="200" Text="...">
+    <namespace:WatermarkTextBox.WatermarkTemplate>
         <DataTemplate>
             <Grid>
                 <Grid.ColumnDefinitions>
@@ -47,6 +47,6 @@ Usage is very similar to a normal [TextBox](https://learn.microsoft.com/en-us/do
                 <ContentPresenter Grid.Column="1" Content="{Binding}" TextElement.Foreground="LightGray" />
             </Grid>
         </DataTemplate>
-    </cc:WatermarkTextBox.WatermarkTemplate>
-</cc:WatermarkTextBox>
+    </namespace:WatermarkTextBox.WatermarkTemplate>
+</namespace:WatermarkTextBox>
 ```
