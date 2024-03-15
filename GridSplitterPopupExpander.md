@@ -4,9 +4,6 @@ Behaves like the AvalonDock side auto popup window, except that it cannot be rip
 
 ![image](https://user-images.githubusercontent.com/23512394/224828476-8134783a-138d-4081-b0fe-84d67f8db06b.png)
 
-### Translation Curiosity
-Curious about what I am doing for translations and how I can bind to translated strings? Check out my WPF transations API, [WPF.Translations](https://github.com/AaronAmberman/WPF.Translations).
-
 ## Properties
 - **CornerRadius** 
     - Gets or sets the corner radius for the expander. (rounded corners)
@@ -58,3 +55,6 @@ There is one protected virtual method called *BuildAndShowPopupWindow*. This is 
 ```
 
 Fairly simple to implement. ***PopupBoundsElement*** should be some kind of root Grid or Border. This is used for positioning and sizing data. This property is required!
+
+### Translation Curiosity
+Curious about what I am doing for translations and how I can bind to translated strings? Check out my WPF transations API, [WPF.Translations](https://github.com/AaronAmberman/WPF.Translations).
