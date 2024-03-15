@@ -1,1 +1,45 @@
-This is the color picker page
+## WPF.AA.CustomControls.ColorPicker
+
+![ColorPickerLayout](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/537ecb60-998c-4c48-983c-cf55c3a92e9c)
+
+A ColorPicker control that can be used to allow users to pick colors.
+
+This ColorPicker uses the HSV color space to calculate values. There are lots of online examples of people drawing gradient images and using the technique to turn that into a [RenderTargetBitmap](https://learn.microsoft.com/en-us/dotnet/api/system.windows.media.imaging.rendertargetbitmap?view=windowsdesktop-8.0) and then use a technique to get a 1 pixel at the click location via a [CroppedBitmap](https://learn.microsoft.com/en-us/dotnet/api/system.windows.media.imaging.croppedbitmap?view=windowsdesktop-8.0). This is not a very good design practice. Instead this ColorPicker uses math in the HSV color space and converts between RGB and HSV. We want to be able to set the color as well and the aforementioned technique does not allow for setting the color.
+
+## Properties
+- **ColorPickerCursor** 
+    - Gets or sets the cursor to show when the user mouses over the square color picker portion of the control.
+- **CornerRadius** 
+    - Gets or sets the corner radius for the ColorPicker. (rounded corners)
+- **HexStringCode** 
+    - Gets or sets the color hex code.
+- **HueColor** 
+    - Gets or sets the hue color (the color for the vertical color slider). Suggested to use SelectedColor.
+- **PreviousColor** 
+    - Gets or sets the previous color. Suggested to use SelectedColor.
+- **SelectedColor** 
+    - Gets or sets the selected color.
+- **SliderRValue** 
+    - Gets or sets the R slider value.
+- **SliderGValue** 
+    - Gets or sets the G slider value.
+- **SliderBValue** 
+    - Gets or sets the B slider value.
+- **SliderAValue** 
+    - Gets or sets the A slider value.
+
+## Methods
+There are no public or protected methods, only private or inherited methods.
+
+## Usage
+![ColorPicker](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/803c6f3c-695f-428f-b8d7-3f68787e751a)
+
+Why do the HueColor and PreviousColor properties suggest use of the SelectedColor property?
+
+As you can see from the picture above, HueColor and PreviousColor really only have an internal use not an external one. They are dependency properties so they can be bound to but it is strongly suggested to not bind to them. Instead bind your color to the SelectedColor property and when the overridden *OnApplyTemplate* method is called the HueColor and PreviousColor will get set as appropriate. 
+
+There is also another reason to not use the HueColor property, we want this color to be set to perfect hue match to the colors available in the vertical ColorSlider. So when the developer sets the SelectedColor property we strip the hue value out of it from the HSV space and that way we can set the appropriate value on the vertical ColorSlider. The vertical ColorSlider looks like this...
+
+![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/e65316df-e99d-48ff-b96e-921a7d74eaf6)
+
+So the range colors is limited on the slider but we want to do our best to match them if we can. You don't want to have to manually do this so let the ColorPicker. Just use the SelectedColor property as suggested and ignore HueColor and PreviousColor.
