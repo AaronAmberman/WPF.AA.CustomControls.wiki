@@ -24,20 +24,20 @@ There are no events other than inherited ones.
 
 ## Usage
 ```
-<cc:PopupExpander ExpandDirection="Right">
-    <cc:PopupExpander.Header>
+<namespace:PopupExpander ExpandDirection="Right">
+    <namespace:PopupExpander.Header>
         <TextBlock Text="Expander w/ Popup">
             <TextBlock.LayoutTransform>
                 <RotateTransform Angle="90" />
             </TextBlock.LayoutTransform>
         </TextBlock>
-    </cc:PopupExpander.Header>
+    </namespace:PopupExpander.Header>
     <Border Background="#FFDDDDDD" BorderBrush="#FF707070" BorderThickness="1">
         <Grid Margin="5">
             <TextBlock Text="Some simple content" />
         </Grid>
     </Border>
-</cc:PopupExpander>
+</namespace:PopupExpander>
 ```
 
 Fairly easy to implement and can hold any kind of content.
