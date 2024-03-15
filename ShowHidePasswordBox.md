@@ -2,6 +2,12 @@
 
 A custom PasswordBox control that can show and hide the plain text entered by the user.
 
+![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/a240f818-6f8e-458a-8a4f-817db5f9b26a)
+
+![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/c73f2b79-1a07-4cc8-b18a-7a729658ac6b)
+
+![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/3f1945f2-fc58-4864-9276-fd5ceca8b8a1)
+
 There is no type of special security on the backend of the control to secure the sensitive data. That is up to you to implement yourself for whatever that means for your application. Our advice is to just make the string you are using with this control have a short life span. Do not keep it in memory unless you are using the value, otherwise clear it from variables. There is also no special work to try to remove it from the .NET runtime. See [SecureString](https://learn.microsoft.com/en-us/dotnet/fundamentals/runtime-libraries/system-security-securestring) class to read more about what .NET does with strings under the hood. A small blurb from the page...
 
 "...Consequently, if a [String](https://learn.microsoft.com/en-us/dotnet/api/system.string) object contains sensitive information such as a password, credit card number, or personal data, there is a risk the information could be revealed after it is used because your application cannot delete the data from computer memory."
