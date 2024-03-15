@@ -32,7 +32,7 @@ This ColorPicker uses the HSV color space to calculate values. There are lots of
 There are no public or protected methods, only private or inherited methods.
 
 ## Usage
-![ColorPicker](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/803c6f3c-695f-428f-b8d7-3f68787e751a)
+![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/ca4493a8-1ccb-4d67-aa8c-3b5cdc6a13ba)
 
 Why do the HueColor and PreviousColor properties suggest use of the SelectedColor property?
 
