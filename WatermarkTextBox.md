@@ -50,3 +50,5 @@ Usage is very similar to a normal [TextBox](https://learn.microsoft.com/en-us/do
     </namespace:WatermarkTextBox.WatermarkTemplate>
 </namespace:WatermarkTextBox>
 ```
+
+![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/3fd34958-1537-4be9-97a9-3174e5ece837)
