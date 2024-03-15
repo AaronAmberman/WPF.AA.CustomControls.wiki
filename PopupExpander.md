@@ -17,7 +17,7 @@ An [Expander](https://learn.microsoft.com/en-us/dotnet/api/system.windows.contro
     - Gets or sets the vertical offset for the popup.
 
 ## Methods
-There are no public or protected methods, only private or inherited methods.
+There are no public or protected methods, only inherited methods.
 
 ## Events
 There are no events other than inherited ones.
