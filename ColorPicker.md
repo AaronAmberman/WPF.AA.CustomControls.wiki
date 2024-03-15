@@ -54,3 +54,8 @@ This control is in an alpha development state but is very functional. There are 
 
 #### Design Note
 This UI of this control is subject to change in the future. I am not 100% sure I want to keep the sliders or make more compact like Photoshop's color picker control.
+
+## Known Issues
+1. There is a size change issue where the selected color circle doesn't properly calculate is position when the control's size changes. (In fact, this isn't even coded yet but it will be added shortly.)
+2. As aforementioned some of the HSV math around the white and black colors cause small value jumps rather than fluid value transition.
+3. The RGB sliders and the HEX box are not 100% functional yet in terms of making the appropriate changes to the control visually.
