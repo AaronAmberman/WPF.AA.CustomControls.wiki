@@ -46,7 +46,7 @@ The PreviousColor needs to be managed externally. This is because there could be
 1. The PreviousColor is updated in real time as the SelectedColor changes.
 2. The PreviousColor stays the same until it is some how "accepted" by the user, say in a dialog popup.
 
-So if this control is not in a dialog and included on the main window, or something, the loaded event would only fire one time and it wouldn't be sufficient to set the PreviousColor from setting the SelectedColor (we used to do this...bad strategy). We rather than try to come up with some strategy to manage the problem we'll leave it up to the devs implementing the ColorPicker.
+So if this control is not in a dialog and included on the main window, or something, the loaded event would only fire one time and it wouldn't be sufficient to set the PreviousColor from setting the SelectedColor (we used to do this...bad strategy). Rather than try to come up with some strategy to manage the problem we'll leave it up to the devs implementing the ColorPicker.
 
 ### HueColor
 It is suggested to not use the HueColor property directly. This color is generally managed by the ColorPicker in this way; if any color property changes (other than PreviousColor) then the SelectedColor is set and the HueColor is set after that. 
