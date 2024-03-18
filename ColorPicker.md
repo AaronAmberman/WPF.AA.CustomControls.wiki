@@ -14,11 +14,14 @@ This ColorPicker uses the HSV color space to calculate values. There are lots of
 - **HexStringCode** 
     - Gets or sets the color hex code.
 - **HueColor** 
-    - Gets or sets the hue color (the color for the vertical color slider). Suggested to use SelectedColor.
+    - Gets or sets the hue color (the color for the vertical color slider).
+    - (remarks) The developer should not need to manage this property too much or at all. When the selected color is set we strip the hue value out of it and assign that value here so that it reflects on the vertical slider. Devs can set this externally but it is not suggested. Instead just manage the SelectedColor.
 - **PreviousColor** 
-    - Gets or sets the previous color. Suggested to use SelectedColor.
+    - Gets or sets the previous color.
+    - (remarks) This color is not managed at all. This is to be managed externally so the dev using this can decide if they want have the previous color update in real time or at some other point. Loaded is not enough because this control might not be in a dialog and loaded will only fire when the control is rendered to the screen. So rather than come up with some internal strategy for managing the PreviousColor we'll just leave it up to the dev implementing the ColorPicker.
 - **SelectedColor** 
     - Gets or sets the selected color.
+    - (remarks) When this property is set the hue value is stripped out of it and then set on the HueColor. This way the HueColor will always reflect the more core hue of the SelectedColor. Clearly, this won't work with colors not on the vertical slider; such as grays, whites and blacks.
 - **SliderRValue** 
     - Gets or sets the R slider value.
 - **SliderGValue** 
@@ -38,15 +41,23 @@ There are no public or protected methods, only private or inherited methods.
 ## Usage
 ![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/1605b5e2-c25d-4a3f-a4c2-de8a6f5f4534)
 
-Why do the HueColor and PreviousColor properties suggest use of the SelectedColor property?
+### PreviousColor
+The PreviousColor needs to be managed externally. This is because there could be 2 strategies desired...
+1. The PreviousColor is updated in real time as the SelectedColor changes.
+2. The PreviousColor stays the same until it is some how "accepted" by the user, say in a dialog popup.
 
-As you can see from the picture above, HueColor and PreviousColor really only have an internal use not an external one. They are dependency properties so they can be bound to but it is strongly suggested to not bind to them. Instead bind your color to the SelectedColor property and when the overridden *OnApplyTemplate* method is called the HueColor and PreviousColor will get set as appropriate. 
+So if this control is not in a dialog and included on the main window, or something, the loaded event would only fire one time and it wouldn't be sufficient to set the PreviousColor from setting the SelectedColor (we used to do this...bad strategy). We rather than try to come up with some strategy to manage the problem we'll leave it up to the devs implementing the ColorPicker.
 
-There is also another reason to not use the HueColor property, we want this color to be set to perfect hue match to the colors available in the vertical ColorSlider. So when the developer sets the SelectedColor property we strip the hue value out of it from the HSV space and that way we can set the appropriate value on the vertical ColorSlider. The vertical ColorSlider looks like this...
+### HueColor
+It is suggested to not use the HueColor property directly. This color is generally managed by the ColorPicker in this way; if any color property changes (other than PreviousColor) then the SelectedColor is set and the HueColor is set after that. 
+
+So if you slide the R slider at the bottom, that will change the SelectedColor, which in turn will set the HueColor to match what the SelectedColor's pure hue is. If you paste a HEX color into the hex TextBox at the bottom then the SelectedColor is set, after that we set the HueColor.
+
+If you want to try to manage the HueColor yourself, we don't suggest, here is what the vertical ColorSlider looks like (to see the available colors)...
 
 ![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/e65316df-e99d-48ff-b96e-921a7d74eaf6)
 
-So the range colors is limited on the slider but we want to do our best to match them if we can. You don't want to have to manually do this so let the ColorPicker. Just use the SelectedColor property as suggested and ignore HueColor and PreviousColor.
+So the range colors is limited on the slider but we want to do our best to match them if we can. You don't want to have to manually do this so let the ColorPicker. Just use the SelectedColor property as suggested and ignore HueColor.
 
 ### No Buttons?
 Yes there are no button at the bottom of this ColorPicker because it is just a control. If you want it in a dialog then you are going to have to put it in a dialog. It was designed this way so that it could also be included on a main page or something where you would not need a Save/Cancel button. So it is up to you on how you want to use it. Keep that in mind.
