@@ -76,5 +76,5 @@ This control is in an alpha development state but is very functional. There are 
 This UI of this control is subject to change in the future. I am not 100% sure I want to keep the sliders or make more compact like Photoshop's color picker control.
 
 ## Known Issues
-1. As aforementioned some of the HSV math around the white and black colors cause small value jumps rather than fluid value transition.
-    1.1. I am not actually sure if it is the math but I will get it figured out.
+ - As aforementioned some of the HSV math around the white and black colors cause small value jumps rather than fluid value transition. 
+    - I am not actually sure if it is the math but I will get it figured out.
