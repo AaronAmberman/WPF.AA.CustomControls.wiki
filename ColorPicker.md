@@ -77,4 +77,4 @@ This UI of this control is subject to change in the future. I am not 100% sure I
 
 ## Known Issues
 1. As aforementioned some of the HSV math around the white and black colors cause small value jumps rather than fluid value transition.
-2. The RGB sliders and the HEX box are not 100% functional yet in terms of making the appropriate changes to the control visually.
+    1.1. I am not actually sure if it is the math but I will get it figured out.
