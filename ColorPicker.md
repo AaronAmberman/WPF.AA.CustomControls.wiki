@@ -53,7 +53,7 @@ It is suggested to not use the HueColor property directly. This color is general
 
 So if you slide the R slider at the bottom, that will change the SelectedColor, which in turn will set the HueColor to match what the SelectedColor's pure hue is. If you paste a HEX color into the hex TextBox at the bottom then the SelectedColor is set, after that we set the HueColor.
 
-If you want to try to manage the HueColor yourself, we don't suggest, here is what the vertical ColorSlider looks like (to see the available colors)...
+If you want to try to manage the HueColor yourself, we don't suggest it, here is what the vertical ColorSlider looks like (to see the available colors)...
 
 ![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/e65316df-e99d-48ff-b96e-921a7d74eaf6)
 
