@@ -21,7 +21,7 @@ This ColorPicker uses the HSV color space to calculate values. There are lots of
     - (remarks) This color is not managed at all. This is to be managed externally so the dev using this can decide if they want have the previous color update in real time or at some other point. Loaded is not enough because this control might not be in a dialog and loaded will only fire when the control is rendered to the screen. So rather than come up with some internal strategy for managing the PreviousColor we'll just leave it up to the dev implementing the ColorPicker.
 - **SelectedColor** 
     - Gets or sets the selected color.
-    - (remarks) When this property is set the hue value is stripped out of it and then set on the HueColor. This way the HueColor will always reflect the more core hue of the SelectedColor. Clearly, this won't work with colors not on the vertical slider; such as grays, whites and blacks.
+    - (remarks) When this property is set the hue value is stripped out of it and then set it on the HueColor. This way the HueColor will always reflect the more core hue of the SelectedColor. Clearly, this won't work with colors not on the vertical slider; such as grays, whites and blacks.
 - **SliderRValue** 
     - Gets or sets the R slider value.
 - **SliderGValue** 
