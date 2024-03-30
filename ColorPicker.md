@@ -68,13 +68,15 @@ Again, this is because this control is not in a dialog, you can put it in one. I
 Yes there are no button at the bottom of this ColorPicker because it is just a control. If you want it in a dialog then you are going to have to put it in a dialog. It was designed this way so that it could also be included on a main page or something where you would not need a Save/Cancel button. So it is up to you on how you want to use it. Keep that in mind.
 
 ### Current State (3/15/2024)
-This control is in an alpha development state but is very functional. There are a few areas on the picker portion where the HSV math causes small jumps rather than fluid value transition. Here are the problematic areas visually (more towards white and black)...
+This control is in an alpha development state but is very functional.
 
-![image](https://github.com/AaronAmberman/WPF.AA.CustomControls/assets/23512394/7d0bcd9b-d982-43ef-95fb-c1d7b0fc9539)
+### Updated Current State (3/30/2024)
+This control is now in a beta state. The issue has been fixed with the color picker.
+
+Warning: WPF.AA.ColorSpace.ColorConverter will not produce 2 way round trip color conversion for colors near black. The color math was compared to several online examples and other open source code on GitHub and it appears similar or identical. More research and testing will be necessary to produce more accurate 2 way round trip color conversions for colors nearing black (if it can even be corrected).
 
 #### Design Note
 This UI of this control is subject to change in the future. I am not 100% sure I want to keep the sliders or make more compact like Photoshop's color picker control.
 
 ## Known Issues
- - As aforementioned some of the HSV math around the white and black colors cause small value jumps rather than fluid value transition. 
-    - I am not actually sure if it is the math but I will get it figured out.
+ - See WPF.AA.ColorSpace.ColorConverter warning.
