@@ -73,10 +73,10 @@ This control is in an alpha development state but is very functional.
 ### Updated Current State (3/30/2024)
 This control is now in a beta state. The issue has been fixed with the color picker.
 
-Warning: WPF.AA.ColorSpace.ColorConverter will not produce 2 way round trip color conversion for colors near black. The color math was compared to several online examples and other open source code on GitHub and it appears similar or identical. More research and testing will be necessary to produce more accurate 2 way round trip color conversions for colors nearing black (if it can even be corrected).
+***Warning***: **WPF.AA.ColorSpace.ColorConverter** will not produce 2 way round trip color conversion for colors near black. The color math was compared to several online examples and other open source code on GitHub and it appears similar or identical. More research and testing will be necessary to produce more accurate 2 way round trip color conversions for colors nearing black (if it can even be corrected).
 
 #### Design Note
 This UI of this control is subject to change in the future. I am not 100% sure I want to keep the sliders or make more compact like Photoshop's color picker control.
 
 ## Known Issues
- - See WPF.AA.ColorSpace.ColorConverter warning.
+ - See WPF.AA.ColorSpace.ColorConverter warning above.
