@@ -44,6 +44,4 @@ As you can see it is very easy to use. However you can setup a UX that is confus
 
 Additional usage note: ValueType and ValueFormat ***have to be*** specified before any value property or the control will function properly!!!
 
-```
 <namespace:NumericUpDown ***ValueType="Decimal" ValueFormat="N2"*** MinValue="0.0" MaxValue="1.0" Step="0.01" Value="0.87" />
-```
