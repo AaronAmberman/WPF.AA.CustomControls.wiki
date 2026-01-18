@@ -47,3 +47,23 @@ As you can see it is very easy to use. However you can setup a UX that is confus
 ```
 <namespace:NumericUpDown ValueType="Decimal" ValueFormat="N2" MinValue="0.0" MaxValue="1.0" Step="0.01" Value="0.87" />
 ```
+
+### NumericUpDownDecimal and NumericUpDownDouble
+In WPF.AA.CustomControls.DataTemplateControls you will find two variants for the NumericUpDown control. The reason is because of DataTemplate boundaries. Google it if you are unfamiliar. These controls do not alter the behavior in any way, they just change the default ValueType to decimal and double. This is the entirity of the code...
+
+```
+using System.Windows;
+
+namespace WPF.AA.CustomControls.DataTemplateControls
+{
+    public class NumericUpDownDecimal : NumericUpDown
+    {
+        static NumericUpDownDecimal()
+        {
+            ValueTypeProperty.OverrideMetadata(typeof(NumericUpDownDecimal), new PropertyMetadata(NumericUpDownType.Decimal));
+        }
+    }
+}
+```
+
+As you can see all we do is override the ValueType property, everything else will be the same...including the UI. You can use these variants anywhere but they are required in DataTemplates if you want something other than Integer. Assignments and bindings will fail because of the coercion mechanism, it will try to use integers to do the math instead of decimals or doubles.
